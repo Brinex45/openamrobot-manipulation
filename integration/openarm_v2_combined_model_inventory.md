@@ -121,7 +121,7 @@ None of these values has been checked against hardware, CAD or the combined mode
 5. **TCP definition** for OpenAMRobot tools, and whether the upstream grasp frame is adopted.
 6. **Measured mass/inertia** of the as-built arms, grippers and any tool; payload is not claimed.
 7. **Mounted-pose calibration** procedure and data.
-8. **MoveIt acceleration limits:** fixed upstream in `openarm_ros2` commit [`f0f6b63`](https://github.com/enactic/openarm_ros2/commit/f0f6b639a65b4d05c1b3055825f4da0205e9330d) (PR #96); the v2.0 joint limits now declare acceleration limits for 16 joints. The configured values have not been physically qualified; see `integration/README.md` and issue [#10](https://github.com/openAMRobot/openarmbot-manipulation/issues/10), which remains open pending owner acceptance.
+8. **MoveIt acceleration limits:** fixed upstream in `openarm_ros2` commit [`f0f6b63`](https://github.com/enactic/openarm_ros2/commit/f0f6b639a65b4d05c1b3055825f4da0205e9330d) (PR #96); the v2.0 joint limits now declare acceleration limits for 16 joints. The configured values have not been physically qualified; see `integration/README.md` and issue [#10](https://github.com/openAMRobot/openamrobot-manipulation/issues/10), which remains open pending owner acceptance.
 9. **Gripper interface choice:** the upstream MoveIt config expects `GripperCommand`, but bring-up provides `JointTrajectoryController`.
 
 ## 8. Documentation discrepancies (reported, not edited here)
